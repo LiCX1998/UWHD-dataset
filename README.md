@@ -1,0 +1,3 @@
+The UWHD dataset is a high-quality, self-built agricultural dataset specifically designed for detecting minute and dense crop targets (wheat heads) from an unmanned aerial vehicle (UAV) perspective. Featuring severe background interference, complex field scenarios, and extreme scale variations, this dataset serves as a highly challenging benchmark for evaluating small object detection algorithms (such as the YOLO series).
+
+Due to the large data volume of high-resolution UAV images and ongoing data organization, the complete UWHD dataset will be progressively uploaded and released in the near future.
